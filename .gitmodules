@@ -1,0 +1,18 @@
+[submodule "message-svc"]
+	path = message-svc
+	url = https://github.com/nedloz/flinty-message-svc
+[submodule "nginx"]
+	path = nginx
+	url = https://github.com/nedloz/flinty-nginx-config
+[submodule "server-svc"]
+	path = server-svc
+	url = https://github.com/nedloz/flinty-server-svc
+[submodule "user-auth-svc"]
+	path = user-auth-svc
+	url = https://github.com/nedloz/flinty-user-auth-svc
+[submodule "ws-gateway"]
+	path = ws-gateway
+	url = https://github.com/nedloz/flinty-ws-gateway
+[submodule "user-settings-svc"]
+	path = user-settings-svc
+	url = https://github.com/nedloz/flinty-user-settings-svc
